@@ -3,7 +3,7 @@
 
 package:
   name: r-modeltime.ensemble
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 55f64a618a2784c9ab3338d483a72da2a041fa7ecae4809e261f3b08198770fd
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
